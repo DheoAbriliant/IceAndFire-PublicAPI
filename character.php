@@ -1,7 +1,7 @@
 <?php
 include("config.php");
 
-$url="https://anapioficeandfire.com/api/characters/" . rand(1, 12);
+$url="https://anapioficeandfire.com/api/characters/" . rand(1, 2134);
  
 $data=http_request_get($url);
   
